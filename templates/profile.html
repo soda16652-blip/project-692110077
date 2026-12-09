@@ -1,65 +1,100 @@
 <!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Jane Doe - Student Directory</title>
-  </head>
-  <body>
-    <header>
-      <a href="home.html">Student Directory</a>
-      <nav>
-        <ul>
-          <li><a href="home.html">Home</a></li>
-          <li><a href="register.html">Register</a></li>
-          <li><a href="students.html">Students</a></li>
-        </ul>
-      </nav>
-    </header>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Directory | Jane Doe</title>
+  <link rel="stylesheet" href="../static/css/styles.css">
+</head>
+<body>
+  <header>
+    <a class="brand" href="home.html"><span class="logo"></span>Student Directory</a>
+    <nav class="nav" aria-label="Main">
+      <ul>
+        <li><a href="home.html">Home</a></li>
+        <li><a href="register.html">Register</a></li>
+        <li><a href="students.html">Students</a></li>
+      </ul>
+    </nav>
+  </header>
 
-    <main>
-      <h1>Jane Doe</h1>
-      <img src="../img/avatar.jpg" alt="Jane Doe profile picture" width="80" height="80">
+  <main class="page">
+    <h1>Jane Doe</h1>
+    <img src="../static/jane-doe.jpg" alt="Profile picture of Jane Doe" width="150" height="150">
 
-      <h2>Student information</h2>
-      <table>
-        <caption>Personal details</caption>
-        <tr><th scope="row">Student ID</th><td>6601001</td></tr>
-        <tr><th scope="row">Email</th><td>jane.doe@example.com</td></tr>
-        <tr><th scope="row">Major</th><td>Computer Science</td></tr>
-        <tr><th scope="row">Year</th><td>2</td></tr>
-      </table>
+    <h2>Student information</h2>
+    <table>
+      <caption>Personal details</caption>
+      <tbody>
+        <tr>
+          <th scope="row">Student ID</th>
+          <td>6601001</td>
+        </tr>
+        <tr>
+          <th scope="row">Email</th>
+          <td>jane.doe@example.com</td>
+        </tr>
+        <tr>
+          <th scope="row">Major</th>
+          <td>Computer Science</td>
+        </tr>
+        <tr>
+          <th scope="row">Year</th>
+          <td>2</td>
+        </tr>
+      </tbody>
+    </table>
 
-      <h2>Grades</h2>
-      <table>
-        <caption>Semester 1/2026</caption>
-        <thead>
-          <tr>
-            <th>Code</th>
-            <th>Course</th>
-            <th>Credits</th>
-            <th>Grade</th>
-          </tr>
-        </thead>
-        <tbody>
-          <tr><td>CS101</td><td>Introduction to Programming</td><td>3</td><td>A</td></tr>
-          <tr><td>MA101</td><td>Calculus I</td><td>3</td><td>B+</td></tr>
-          <tr><td>EN101</td><td>English Communication</td><td>2</td><td>A</td></tr>
-          <tr><td>PH101</td><td>Physics I</td><td>3</td><td>C+</td></tr>
-        </tbody>
-        <tfoot>
-          <tr>
-            <th scope="row" colspan="2">GPA</th>
-            <td colspan="2">Calculated with Python in Chapter 6</td>
-          </tr>
-        </tfoot>
-      </table>
+    <h2>Grades</h2>
+    <table>
+      <caption>Semester 1/2026</caption>
+      <thead>
+        <tr>
+          <th scope="col">Code</th>
+          <th scope="col">Course</th>
+          <th scope="col">Credits</th>
+          <th scope="col">Grade</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>CS101</td>
+          <td>Introduction to Programming</td>
+          <td>3</td>
+          <td>A</td>
+        </tr>
+        <tr>
+          <td>MA101</td>
+          <td>Calculus I</td>
+          <td>3</td>
+          <td>B+</td>
+        </tr>
+        <tr>
+          <td>EN101</td>
+          <td>English Communication</td>
+          <td>2</td>
+          <td>A</td>
+        </tr>
+        <tr>
+          <td>PH101</td>
+          <td>Physics I</td>
+          <td>3</td>
+          <td>C+</td>
+        </tr>
+      </tbody>
+      <tfoot>
+        <tr>
+          <th scope="row" colspan="2">GPA</th>
+          <td colspan="2">Calculated with Python in Chapter 6</td>
+        </tr>
+      </tfoot>
+    </table>
 
-      <p><a href="students.html">&larr; Back to students</a></p>
-    </main>
+    <a href="students.html">&larr; Back to students</a>
+  </main>
 
-    <footer>
-      <p>&copy; 2026 Student Directory &middot; Web Development with Flask</p>
-    </footer>
-  </body>
+  <footer>
+    <p>&copy; 2026 Student Directory &middot; Web Development with Flask</p>
+  </footer>
+</body>
 </html>
