@@ -4,24 +4,24 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Student Directory | Register</title>
-  <link rel="stylesheet" href="../static/css/styles.css">
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/styles.css') }}">
 </head>
 <body>
-  <header>
-    <a class="brand" href="home.html"><span class="logo"></span>Student Directory</a>
+  <>
+    <a class="brand" href="{{ url_for('home') }}"><span class="logo"></span>Student Directory</a>
     <nav class="nav" aria-label="Main">
       <ul>
-        <li><a href="home.html">Home</a></li>
-        <li><a href="register.html" class="active" aria-current="page">Register</a></li>
-        <li><a href="students.html">Students</a></li>
+        <li><a href="{{ url_for('home') }}">Home</a></li>
+        <li><a href="{{ url_for('register') }}" class="active" aria-current="page">Register</a></li>
+        <li><a href="{{ url_for('students') }}">Students</a></li>
       </ul>
     </nav>
-  </header>
+  <
 
   <main class="page">
     <h1 class="center">Register a student</h1>
     <p class="lead center">Add a new student to the directory.</p>
-    <form class="card form-card" action="students.html" method="get">
+    <form class="card" action="{{ url_for('welcome') }}" method="post">
       <div class="row">
         <div class="field"><label for="first_name">First name</label><input type="text" id="first_name" name="first_name" autocomplete="given-name" required></div>
         <div class="field"><label for="last_name">Last name</label><input type="text" id="last_name" name="last_name" autocomplete="family-name" required></div>
@@ -41,10 +41,10 @@
       </div>
       <fieldset class="field checks">
           <legend>Year</legend>
-          <label><input type="checkbox" name="year" value="1"> 1</label>
-          <label><input type="checkbox" name="year" value="2"> 2</label>
-          <label><input type="checkbox" name="year" value="3"> 3</label>
-          <label><input type="checkbox" name="year" value="4"> 4</label>
+          <label><input type="radio" name="year" value="1"> 1</label>
+          <label><input type="radio" name="year" value="2"> 2</label>
+          <label><input type="radio" name="year" value="3"> 3</label>
+          <label><input type="radio" name="year" value="4"> 4</label>
         </fieldset>
       <fieldset class="field checks">
           <legend>Interests</legend>

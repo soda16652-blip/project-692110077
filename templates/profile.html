@@ -4,23 +4,23 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Student Directory | Jane Doe</title>
-  <link rel="stylesheet" href="../static/css/styles.css">
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/styles.css') }}">
 </head>
 <body>
   <header>
-    <a class="brand" href="home.html"><span class="logo"></span>Student Directory</a>
+    <a class="brand" href="{{ url_for('home') }}"><span class="logo"></span>Student Directory</a>
     <nav class="nav" aria-label="Main">
       <ul>
-        <li><a href="home.html">Home</a></li>
-        <li><a href="register.html">Register</a></li>
-        <li><a href="students.html">Students</a></li>
+        <li><a href="{{ url_for('home') }}">Home</a></li>
+        <li><a href="{{ url_for('register') }}">Register</a></li>
+        <li><a href="{{ url_for('students') }}">Students</a></li>
       </ul>
     </nav>
   </header>
 
   <main class="page profile">
     <div class="profile-photo">
-      <img src="../img/avatar.jpg" alt="Profile picture of Jane Doe" width="150" height="150">
+      <img src="{{ url_for('static', filename='img/avatar.jpg') }}" alt="Profile picture of Jane Doe" width="150" height="150">
       <p>Jane Doe &middot; 6601001</p>
     </div>
 

@@ -4,16 +4,16 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Student Directory | Students</title>
-  <link rel="stylesheet" href="../static/css/styles.css">
+  <link rel="stylesheet" 	href="{{ url_for('static', filename='css/styles.css') }}"
 </head>
 <body>
   <header>
-    <a class="brand" href="home.html"><span class="logo"></span>Student Directory</a>
+    <a class="brand" href="{{ url_for('home') }}"><span class="logo"></span>Student Directory</a>
     <nav class="nav" aria-label="Main">
       <ul>
-        <li><a href="home.html">Home</a></li>
-        <li><a href="register.html">Register</a></li>
-        <li><a href="students.html" class="active" aria-current="page">Students</a></li>
+        <li><a href="{{ url_for('home') }}">Home</a></li>
+        <li><a href="{{ url_for('register') }}">Register</a></li>
+        <li><a href="{{ url_for('students') }}" class="active" aria-current="page">Students</a></li>
       </ul>
     </nav>
   </header>
@@ -21,7 +21,7 @@
   <main class="page">
     <div class="page-header">
       <h1>Students</h1>
-      <a class="btn" href="register.html">+ Add student</a>
+      <a class="btn" href="{{ url_for('register') }}">+ Add student</a>
     </div>
     <table>
       <caption>Registered students (sample data)</caption>

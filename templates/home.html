@@ -4,16 +4,16 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Student Directory | Home</title>
-  <link rel="stylesheet" href="../static/css/styles.css">
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/styles.css') }}">
 </head>
 <body>
   <header>
-    <a class="brand" href="home.html"><span class="logo"></span>Student Directory</a>
+    <a class="brand" href="{{ url_for('home') }}"><span class="logo"></span>Student Directory</a>
     <nav class="nav" aria-label="Main">
       <ul>
-        <li><a href="home.html" class="active" aria-current="page">Home</a></li>
-        <li><a href="register.html">Register</a></li>
-        <li><a href="students.html">Students</a></li>
+        <li><a href="{{ url_for('home') }}" class="active" aria-current="page">Home</a></li>
+        <li><a href="{{ url_for('register') }}">Register</a></li>
+        <li><a href="{{ url_for('students') }}">Students</a></li>
       </ul>
     </nav>
   </header>
@@ -22,9 +22,9 @@
     <div class="hero-text">
       <h1>Keep every student in one place</h1>
       <p class="lead">Register students, check their emails and see everyone in one clean list.</p>
-      <a class="btn" href="register.html">Get Started</a>
+      <a class="btn" href="{{ url_for('register') }}">Get Started</a>
     </div>
-    <img class="hero-art" src="../static/img/hero.jpg" alt="">
+    <img class="hero-art" src="{{ url_for('static', filename='img/hero.jpg') }}" alt="">
   </main>
 
   <footer>
