@@ -121,10 +121,10 @@ header {
 
 .hero-art {
   display: inline-block;
-  width: 40%;
-  height: 280px;
-  margin-left: 10%;
-  background: #ccfbf1;
+  width: 44%;
+  height: 300px;
+  margin-left: 6%;
+  object-fit: contain;
   vertical-align: middle;
 }
 
@@ -252,4 +252,95 @@ footer {
   padding: 24px 32px;
   color: var(--muted);
   text-align: center;
+}
+
+h1, h2 {
+  font-family: Georgia, serif;
+}
+
+.form-card {
+  max-width: 640px;
+}
+
+.row .field {
+  display: inline-block;
+  width: 48%;
+  vertical-align: top;
+}
+
+.row .field + .field {
+  margin-left: 2%;
+}
+
+select,
+textarea {
+  width: 100%;
+  padding: 10px 12px;
+  font: inherit;
+  background: #ffffff;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+}
+
+.checks {
+  padding: 0;
+  border: 0;
+}
+
+legend {
+  margin-bottom: 6px;
+  font-weight: 600;
+}
+
+.checks label {
+  display: inline-block;
+  margin-right: 20px;
+  font-weight: 400;
+}
+
+.checks input {
+  display: inline-block;
+  width: auto;
+}
+
+.profile-photo {
+  display: inline-block;
+  width: 26%;
+  padding: 24px 8px;
+  text-align: center;
+  vertical-align: top;
+  background: #ffffff;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+}
+
+.profile-photo img {
+  max-width: 100%;
+  border-radius: 50%;
+}
+
+.profile-photo p {
+  color: var(--muted);
+}
+
+.profile-info {
+  display: inline-block;
+  width: 70%;
+  margin-left: 3%;
+  vertical-align: top;
+}
+
+.profile-info h1 {
+  margin-top: 0;
+}
+
+fieldset.checks {
+  margin: 0 0 16px;
+}
+
+@media (max-width: 640px) {
+  .hero-text, .hero-art, .row .field, .profile-photo, .profile-info {
+    width: 100%;
+    margin-left: 0;
+  }
 }

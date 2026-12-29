@@ -21,18 +21,43 @@
   <main class="page">
     <h1 class="center">Register a student</h1>
     <p class="lead center">Add a new student to the directory.</p>
-    <form class="card" action="students.html" method="get">
-      <div class="field">
-        <label for="first_name">First name</label>
-        <input type="text" id="first_name" name="first_name" autocomplete="given-name" required>
+    <form class="card form-card" action="students.html" method="get">
+      <div class="row">
+        <div class="field"><label for="first_name">First name</label><input type="text" id="first_name" name="first_name" autocomplete="given-name" required></div>
+        <div class="field"><label for="last_name">Last name</label><input type="text" id="last_name" name="last_name" autocomplete="family-name" required></div>
       </div>
-      <div class="field">
-        <label for="last_name">Last name</label>
-        <input type="text" id="last_name" name="last_name" autocomplete="family-name" required>
+      <div class="field"><label for="email">Email</label><input type="email" id="email" name="email" autocomplete="email" required></div>
+      <div class="row">
+        <div class="field"><label for="student_id">Student ID</label><input type="text" id="student_id" name="student_id" placeholder="6601001" required></div>
+        <div class="field">
+          <label for="major">Major</label>
+          <select id="major" name="major" required>
+            <option value="">Choose a major</option>
+            <option>Computer Science</option>
+            <option>Information Technology</option>
+            <option>Software Engineering</option>
+          </select>
+        </div>
       </div>
+      <fieldset class="field checks">
+          <legend>Year</legend>
+          <label><input type="checkbox" name="year" value="1"> 1</label>
+          <label><input type="checkbox" name="year" value="2"> 2</label>
+          <label><input type="checkbox" name="year" value="3"> 3</label>
+          <label><input type="checkbox" name="year" value="4"> 4</label>
+        </fieldset>
+      <fieldset class="field checks">
+          <legend>Interests</legend>
+          <label><input type="checkbox" name="interests" value="Coding"> Coding</label>
+          <label><input type="checkbox" name="interests" value="Design"> Design</label>
+          <label><input type="checkbox" name="interests" value="Data"> Data</label>
+        </fieldset>
       <div class="field">
-        <label for="email">Email</label>
-        <input type="email" id="email" name="email" autocomplete="email" required>
+        <label for="note">Note</label>
+        <textarea id="note" name="note" rows="3"></textarea>
+      </div>
+      <div class="field checks">
+        <label><input type="checkbox" name="confirm" required> I confirm this information is correct</label>
       </div>
       <button class="btn btn-block" type="submit">Submit</button>
     </form>
