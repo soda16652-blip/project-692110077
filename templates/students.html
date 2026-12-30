@@ -34,18 +34,18 @@
       </thead>
       <tbody>
         <tr>
-          <td><a href="profile.html">Doe, Jane</a></td>
+          <td><a href="{{ url_for('profile') }}">Doe, Jane</a></td>
           <td>jane.doe@example.com</td>
           <td><span class="badge badge-valid"><span class="dot"></span>Valid</span></td>
         </tr>
         <tr>
-          <td><a href="profile.html">Smith, John</a></td>
+          <td><a href="{{ url_for('profile') }}">Smith, John</a></td>
           <td>john.smith@example.org</td>
           <td><span class="badge badge-valid"><span class="dot"></span>Valid</span></td>
         </tr>
         <tr>
-          <td><a href="profile.html">Lee, Sam</a></td>
-          <td>sam.lee@example</td>
+          <td><a href="{{ url_for('profile') }}">Lee, Sam</a></td>
+          <td>sam.lee@example.com</td>
           <td><span class="badge badge-invalid"><span class="dot"></span>Invalid</span></td>
         </tr>
       </tbody>

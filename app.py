@@ -19,12 +19,6 @@ def hello():
     return "Hello, Flask!"
 
 
-# NO 2
-@app.route("/about")
-def about():
-    return "Student Directory, version 1"
-
-
 # NO 3
 @app.route("/")
 def home():
